@@ -1,0 +1,6 @@
+ipykernel
+pandas
+seaborn
+matplotlib
+numpy
+sklearn.utils
